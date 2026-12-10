@@ -1,0 +1,12 @@
+# Obsidian 界面状态，经常变动，不纳入版本管理
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# 回收站
+.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
